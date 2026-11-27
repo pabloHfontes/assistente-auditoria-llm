@@ -1,0 +1,11 @@
+PACIENTE 1 (ID: 1001)
+Data: 12/10/2026
+Evolução: Paciente deu entrada no pronto atendimento com quadro de dor torácica típica. Submetido a eletrocardiograma que evidenciou supradesnivelamento do segmento ST. Encaminhado imediatamente para a hemodinâmica. Realizado cateterismo com implante de dois stents farmacológicos. Paciente evoluiu estável, sem intercorrências. Prescrito AAS e Clopidogrel.
+
+PACIENTE 2 (ID: 1002)
+Data: 14/10/2026
+Evolução: Paciente compareceu para exames de rotina. Relata fadiga leve e aumento de peso. Exames laboratoriais mostraram colesterol total de 320 mg/dL (muito acima do ideal) e TSH elevado (suspeita de hipotireoidismo). Orientado a retornar com endocrinologista. Sem queixas cardiológicas agudas no momento.
+
+PACIENTE 3 (ID: 1003)
+Data: 15/10/2026
+Evolução: Paciente de 45 anos, tabagista, deu entrada com quadro de falta de ar súbita e tosse seca. Ausculta pulmonar com crepitações em base direita. Raio-X indicou pneumonia. Iniciado antibiótico venoso. Solicitado teste de troponina para descartar origem cardíaca da dispneia. Resultado da troponina deu negativo.
